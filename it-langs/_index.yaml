@@ -1,6 +1,6 @@
 # it-langs — catalog index (fetch this first; then per-language fiches by slug)
 catalog: it-langs
-repo: KortexBase/syntax
+repo: KortexY/syntax
 purpose: 'One YAML fiche per programming language, built for the Pica (Picandra Everwise) agent on Pollinations.
   Coverage: the whole history of programming languages — pioneers to the AI era — including formats, queries, hardware
   description, proof assistants and esoteric languages.'
